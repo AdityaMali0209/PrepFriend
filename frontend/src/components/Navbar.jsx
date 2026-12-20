@@ -1,5 +1,6 @@
 import { BrainCircuit } from 'lucide-react'
 import { Link } from 'react-router-dom'
+import BackendStatus from './BackendStatus'
 
 export default function Navbar() {
   return (
@@ -24,6 +25,8 @@ export default function Navbar() {
           <a href="/#features" className="text-slate-700 hover:text-indigo-600">
             Features
           </a>
+
+          <BackendStatus />
 
           <Link
             to="/login"
